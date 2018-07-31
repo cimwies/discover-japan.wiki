@@ -7,4 +7,8 @@
 
 Copy image folders into public folder, then build the App
 
+## Google Map individual styling is not working for Korea
+[Googles Info]( Note from Google about Korea: https://productforums.google.com/forum/#!topic/maps-ko/AI_0FslsAs4)
+
+
 
